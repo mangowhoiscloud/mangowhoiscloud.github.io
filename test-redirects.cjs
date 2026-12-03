@@ -14,6 +14,10 @@ const cases = {
  '/geode/research/': 'https://tech.mangowhois.ai/',
  '/geode/': 'https://mangowhois.ai/products/geode/',
  '/eco2/': 'https://mangowhois.ai/eco2/',
+ '/portfolio/eco2': 'https://mangowhois.ai/eco2/',
+ '/portfolio/eco2/?lang=en#stack': 'https://mangowhois.ai/eco2/?lang=en#stack',
+ '/portfolio/geode': 'https://mangowhois.ai/geode/',
+ '/portfolio/other': 'https://mangowhois.ai/',
  '/': 'https://mangowhois.ai/',
  '/https://example.org/': 'https://mangowhois.ai/'
 };

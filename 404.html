@@ -18,6 +18,8 @@ function destination(input) {
     const reader = { geode: 'geode/', 'jev-system1-offloading': 'jev/offloading/', jevdb: 'jev/jevdb/' }[research[1]] || '';
     return 'https://tech.mangowhois.ai/' + reader + url.search + url.hash;
   }
+  const portfolio = path.match(/^\/portfolio\/(eco2|geode)\/?$/);
+  if (portfolio) return `https://mangowhois.ai/${portfolio[1]}/` + url.search + url.hash;
   const geode = path.match(/^\/geode(\/.*)?$/);
   const target = geode ? 'https://mangowhois.ai/products/geode' + (geode[1] || '/')
     : /^\/eco2(\/|$)/.test(path) ? 'https://mangowhois.ai/eco2/'
